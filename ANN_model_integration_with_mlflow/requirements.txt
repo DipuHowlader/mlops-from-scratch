@@ -1,0 +1,113 @@
+# ═══════════════════════════════════════════════════════════
+# CORE SCIENTIFIC COMPUTING
+# ═══════════════════════════════════════════════════════════
+
+# numpy: N-dimensional array library
+# The foundation of scientific Python. Pandas, TensorFlow, sklearn all use it.
+# numpy arrays are stored in contiguous memory blocks → very fast
+# Used for: matrix operations, array manipulation, random number generation
+numpy==1.24.3
+
+# pandas: Data manipulation and analysis
+# Built on top of numpy. Adds named columns, SQL-like operations, CSV I/O.
+# The "spreadsheet" of Python — every data scientist uses this daily.
+# Used for: loading CSV, EDA, feature engineering, data cleaning
+pandas==2.0.3
+
+# ═══════════════════════════════════════════════════════════
+# MACHINE LEARNING FRAMEWORK
+# ═══════════════════════════════════════════════════════════
+
+# tensorflow: Google's deep learning framework
+# Includes Keras as the high-level API (tensorflow.keras)
+# TF handles: automatic differentiation, GPU execution, model saving
+# Version 2.x uses eager execution by default (like normal Python)
+tensorflow==2.13.0
+
+# keras: High-level neural network API
+# In TF 2.x, keras is included IN tensorflow as tensorflow.keras
+# This standalone package is for TF 2.x compatibility
+keras==2.13.1
+
+# scikit-learn: Traditional ML algorithms and preprocessing
+# Not for building the ANN, but critical for:
+#   - StandardScaler (feature normalization)
+#   - train_test_split (data splitting)
+#   - metrics (confusion_matrix, roc_auc_score, classification_report)
+#   - LabelEncoder (encoding categorical variables)
+scikit-learn==1.3.0
+
+# ═══════════════════════════════════════════════════════════
+# MLFLOW — THE MAIN FOCUS OF THIS COURSE
+# ═══════════════════════════════════════════════════════════
+
+# mlflow: Open source platform for ML lifecycle management
+# Core MLflow package — includes tracking, projects, models, registry
+# Also installs the mlflow CLI and UI server
+mlflow==2.8.1
+
+# ═══════════════════════════════════════════════════════════
+# VISUALIZATION
+# ═══════════════════════════════════════════════════════════
+
+# matplotlib: Foundational plotting library
+# Everything else (seaborn, pandas plotting) builds on matplotlib
+# Used for: training curves, custom plots, saving figures as artifacts
+matplotlib==3.7.2
+
+# seaborn: Statistical visualization built on matplotlib
+# Higher-level API with beautiful defaults
+# Used for: correlation heatmaps, distribution plots, count plots
+seaborn==0.12.2
+
+# ═══════════════════════════════════════════════════════════
+# HYPERPARAMETER OPTIMIZATION
+# ═══════════════════════════════════════════════════════════
+
+# optuna: Hyperparameter optimization framework
+# Used in Phase 8 for automated hyperparameter search
+# Integrates directly with MLflow for tracking optimization trials
+optuna==3.3.0
+
+# ═══════════════════════════════════════════════════════════
+# API AND DEPLOYMENT
+# ═══════════════════════════════════════════════════════════
+
+# fastapi: Modern, fast web framework for building APIs
+# Used in Phase 11 to create a prediction REST API
+# Much faster than Flask, has built-in data validation
+fastapi==0.103.1
+
+# uvicorn: ASGI server to run FastAPI
+# The web server that actually handles HTTP requests
+uvicorn==0.23.2
+
+# pydantic: Data validation using Python type hints
+# FastAPI uses this internally; we use it for request/response schemas
+pydantic==1.10.13
+
+# ═══════════════════════════════════════════════════════════
+# UTILITIES
+# ═══════════════════════════════════════════════════════════
+
+# python-dotenv: Load .env files into environment variables
+# Allows os.getenv('MLFLOW_TRACKING_URI') to work with .env
+python-dotenv==1.0.0
+
+# pyyaml: Parse YAML configuration files
+# Used to load configs/model_config.yaml
+PyYAML==6.0.1
+
+# imbalanced-learn: Tools for imbalanced datasets
+# Customer churn data has class imbalance (~26% churn)
+# Provides SMOTE and other resampling techniques
+imbalanced-learn==0.11.0
+
+# requests: HTTP library for making API calls
+# Used to test our deployment endpoint
+requests==2.31.0
+
+# joblib: Efficient Python serialization
+# Used internally by scikit-learn; we use it to save preprocessors
+joblib==1.3.2
+

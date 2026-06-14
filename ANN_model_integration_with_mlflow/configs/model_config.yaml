@@ -1,0 +1,34 @@
+model:
+  name: "ChurnPredictionANN"
+
+  architecture:
+    #input layer
+    input-dim:null
+
+    #hidden layers
+    hidden-layers:
+      - units: 64
+        activation: "relu"
+        dopout-rate: 0.3
+        batch-normalization: true
+      - units: 32
+        activation: "relu"
+        dropout-rate: 0.3
+        batch-normalization: true
+      - units: 16
+        activation: "relu"
+        dropout-rate: 0.2
+        batch-normalization: true
+      
+    #output layer
+    output-layer:
+      units: 1
+      activation: "sigmoid"
+  complication:
+    loss-function: "binary_crossentropy"
+    optimizer: "adam"
+    metrics: 
+      - "accuracy"
+      - "precision"
+      - "recall"
+      - "AUC"

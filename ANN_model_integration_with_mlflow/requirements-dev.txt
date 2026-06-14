@@ -1,0 +1,43 @@
+# Install production requirements first
+-r requirements.txt
+
+# ═══════════════════════════════════════════════════════════
+# TESTING
+# ═══════════════════════════════════════════════════════════
+
+# pytest: Testing framework
+pytest==7.4.0
+
+# pytest-cov: Test coverage reporting
+pytest-cov==4.1.0
+
+# ═══════════════════════════════════════════════════════════
+# CODE QUALITY
+# ═══════════════════════════════════════════════════════════
+
+# black: Opinionated code formatter
+# Run: black src/ — formats all Python files consistently
+black==23.7.0
+
+# flake8: Style guide enforcement (PEP 8)
+flake8==6.1.0
+
+# isort: Import statement organizer
+isort==5.12.0
+
+# ═══════════════════════════════════════════════════════════
+# NOTEBOOKS
+# ═══════════════════════════════════════════════════════════
+
+# jupyter: Interactive notebooks for exploration
+jupyter==1.0.0
+
+# ipykernel: Connects our venv to Jupyter
+ipykernel==6.25.0
+
+# ═══════════════════════════════════════════════════════════
+# PROFILING AND DEBUGGING
+# ═══════════════════════════════════════════════════════════
+
+# memory-profiler: Measure memory usage
+memory-profiler==0.61.0

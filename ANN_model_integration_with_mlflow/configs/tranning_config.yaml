@@ -1,0 +1,24 @@
+#tranning config
+training:
+  batch_size: 32
+  epochs: 100
+  validation_split: 0.2
+  num_epochs: 100
+  
+  early_stopping:
+    enabled: true
+    monitor: "val_loss"
+    patience: 10
+    restore_best_weights: true
+    min_delta: 0.001
+
+  use_class_weights: true
+
+  delta:
+    test_size: 0.2
+    validation_size: 0.2
+    stratify: true
+  preprocessing:
+    scaling: "standard"
+    encoding: "one-hot"
+    handle_missing_values: "median"

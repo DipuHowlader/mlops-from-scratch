@@ -1,0 +1,18 @@
+mlflow:
+  tracking_uri: "http://localhost:5000"
+  experiment_name: "churn_prediction_ANN"
+  registry_model_name: "churn_prediction_ANN_model"
+
+  default_tags:
+    project: "churn_prediction"
+    team: "ml_engineering"
+    dataset: "telcom_churn"
+    framework: "TensorFlow"
+  artifacts:
+    log_plots: true
+    log_model_summary: true
+    log_confusion_matrix: true
+    log_roc_curve: true
+    log_feature_importance: true
+
+    
